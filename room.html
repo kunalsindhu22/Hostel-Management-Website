@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Allocation | CampusStay</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="room.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Campustay</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="logout.html">Log Out</a></li>
+      <li><a href="language.html">Language</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <a href="myinfo.html"><i class="fa-solid fa-user"></i> My Info</a>
+    <a href="room.html" class="active"><i class="fa-solid fa-bed"></i> Room Allocation</a>
+    <a href="housekeeping.html"><i class="fa-solid fa-broom"></i> Housekeeping</a>
+    <a href="laundry.html"><i class="fa-solid fa-shirt"></i> Laundry</a>
+    <a href="fee.html"><i class="fa-solid fa-credit-card"></i>Payments</a>
+    <a href="customer.html"><i class="fa-solid fa-headset"></i> Customer Service</a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <div class="room-container">
+      <div class="room-image">
+        <img src="images/allo.jpg" alt="illustration">
+      </div>
+
+      <div class="room-info">
+        <h1><i class="fa-solid fa-door-closed"></i> Room Allocation Details</h1>
+
+        <div class="room-details">
+          <p><strong>Block:</strong> A-3</p>
+          <p><strong>Room Number:</strong> 204</p>
+          <p><strong>Room Type:</strong> Triple Occupancy</p>
+          <p><strong>Allotted Date:</strong> 5th August 2025</p>
+          <p><strong>Warden:</strong> Ms. Chanda Sharma</p>
+        </div>
+
+        <h2><i class="fa-solid fa-users"></i> Roommates</h2>
+        <div class="roommates">
+          <div class="mate">
+            <img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" alt="Roommate 1">
+            <p><strong>Name:</strong> Nandini Gupta</p>
+            <p><strong>Student ID:</strong> STU12411</p>
+          </div>
+          <div class="mate">
+            <img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" alt="Roommate 2">
+            <p><strong>Name:</strong> Rhea Jain</p>
+            <p><strong>Student ID:</strong> STU12432</p>
+          </div>
+        </div>
+
+        <button id="requestBtn" class="btn request"><i class="fa-solid fa-paper-plane"></i> Request Room Change</button>
+
+        <form id="requestForm" class="request-form" style="display: none;">
+          <h3><i class="fa-solid fa-envelope"></i> Room Change Request</h3>
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+          <label for="studentId">Student ID</label>
+          <input type="text" id="studentId" placeholder="Enter your student ID" required>
+
+          <label for="contact">Contact Number</label>
+          <input type="tel" id="contact" placeholder="Enter your contact number" required>
+
+          <label for="reason">Reason for Change</label>
+          <textarea id="reason" rows="4" placeholder="Enter your reason here..."></textarea>
+
+          <button type="submit" class="btn submit"><i class="fa-solid fa-check"></i> Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="room.js"></script>
+</body>
+</html>

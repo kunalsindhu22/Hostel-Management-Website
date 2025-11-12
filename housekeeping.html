@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Housekeeping | CampusStay</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="housekeeping.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Campustay</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="logout.html">Log Out</a></li>
+      <li><a href="language.html">Language</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <a href="myinfo.html"><i class="fa-solid fa-user"></i> My Info</a>
+    <a href="room.html"><i class="fa-solid fa-bed"></i> Room Allocation</a>
+    <a href="housekeeping.html" class="active"><i class="fa-solid fa-broom"></i> Housekeeping</a>
+    <a href="laundry.html"><i class="fa-solid fa-shirt"></i> Laundry</a>
+    <a href="fee.html"><i class="fa-solid fa-credit-card"></i>Payments</a>
+    <a href="customer.html"><i class="fa-solid fa-headset"></i> Customer Service</a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <div class="housekeeping-container">
+      <div class="housekeeping-image">
+        <img src="images/housekeeping.jpg" alt="Housekeeping illustration">
+      </div>
+
+      <div class="housekeeping-info">
+        <h1><i class="fa-solid fa-broom"></i> Housekeeping Overview</h1>
+
+        <div class="details">
+          <p><strong>Room Number:</strong> 204</p>
+          <p><strong>Cleaning Type:</strong> General + Bathroom Cleaning</p>
+          <p><strong>Last Cleaned:</strong> 8th November 2025, 10:00 AM</p>
+          <p><strong>Next Scheduled Cleaning:</strong> 11th November 2025, 9:30 AM</p>
+          <p><strong>Status:</strong> Scheduled</p>
+        </div>
+
+        <h2><i class="fa-solid fa-person"></i> Assigned Housekeeper</h2>
+        <div class="staff-card">
+          <img src="images/woman.jpg" alt="Housekeeper">
+          <div class="staff-details">
+            <p><strong>Name:</strong> Rajeshwari Kumar</p>
+            <p><strong>Contact:</strong> +91 9876543210</p>
+            <p><strong>Shift:</strong> Morning (8:00 AM - 2:00 PM)</p>
+          </div>
+        </div>
+
+        <button id="requestBtn" class="btn request"><i class="fa-solid fa-plus"></i> Request Extra Cleaning</button>
+
+        <form id="requestForm" class="request-form" style="display: none;">
+          <h3><i class="fa-solid fa-clipboard-list"></i> Extra Cleaning Request</h3>
+
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your full name" required>
+
+          <label for="studentId">Student ID</label>
+          <input type="text" id="studentId" placeholder="Enter your student ID" required>
+
+          <label for="room">Room Number</label>
+          <input type="text" id="room" placeholder="Enter your room number" required>
+
+          <label for="cleaningType">Cleaning Type</label>
+          <select id="cleaningType" required>
+            <option value="">Select Cleaning Type</option>
+            <option>General Cleaning</option>
+            <option>Deep Cleaning</option>
+            <option>Bathroom Only</option>
+            <option>Emergency Cleaning</option>
+          </select>
+
+          <label for="description">Additional Notes</label>
+          <textarea id="description" rows="4" placeholder="Mention any specific area to be cleaned..."></textarea>
+
+          <button type="submit" class="btn submit"><i class="fa-solid fa-paper-plane"></i> Submit Request</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="housekeeping.js"></script>
+</body>
+</html>

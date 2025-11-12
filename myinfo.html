@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Info | CampusStay</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="myinfo.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Campustay</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="logout.html">Log Out</a></li>
+      <li><a href="#" id="language">Language</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <a href="myinfo.html" class="active"><i class="fa-solid fa-user"></i> My Info</a>
+    <a href="room.html"><i class="fa-solid fa-bed"></i> Room Allocation</a>
+    <a href="housekeeping.html"><i class="fa-solid fa-broom"></i> Housekeeping</a>
+    <a href="laundry.html"><i class="fa-solid fa-shirt"></i> Laundry</a>
+    <a href="fee.html"><i class="fa-solid fa-credit-card"></i>Payments</a>
+    <a href="customer.html"><i class="fa-solid fa-headset"></i> Customer Service</a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <div class="info-container">
+      <div class="profile-section">
+        <img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" alt="Profile" id="profilePic">
+        <label for="uploadPic" class="upload-icon">
+          <i class="fa-solid fa-camera"></i>
+        </label>
+        <input type="file" id="uploadPic" accept="image/*">
+      </div>
+
+      <h1><i class="fa-solid fa-id-card"></i> My Information</h1>
+      
+      <form id="infoForm" class="info-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" value="Brahmleen Kaur" disabled>
+        </div>
+
+        <div class="form-group">
+          <label for="studentId">Student ID</label>
+          <input type="text" id="studentId" value="STU12345" disabled>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" value="brahmleen@example.com" disabled>
+        </div>
+
+        <div class="form-group">
+          <label for="block">Hostel Block</label>
+          <input type="text" id="block" value="A-3" disabled>
+        </div>
+
+        <div class="form-group">
+          <label for="room">Room Number</label>
+          <input type="text" id="room" value="204" disabled>
+        </div>
+
+        <div class="btn-container">
+          <button type="button" id="editBtn" class="btn edit"><i class="fa-solid fa-pen"></i> Edit</button>
+          <button type="submit" id="saveBtn" class="btn save" style="display:none;"><i class="fa-solid fa-floppy-disk"></i> Save</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- External JS -->
+  <script src="myinfo.js"></script>
+</body>
+</html>
+

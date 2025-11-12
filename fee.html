@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fee Payment | CampusStay</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="fee.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Campustay</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="logout.html">Log Out</a></li>
+      <li><a href="language.html">Language</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <a href="myinfo.html"><i class="fa-solid fa-user"></i> My Info</a>
+    <a href="room.html"><i class="fa-solid fa-bed"></i> Room Allocation</a>
+    <a href="housekeeping.html"><i class="fa-solid fa-broom"></i> Housekeeping</a>
+    <a href="laundry.html"><i class="fa-solid fa-shirt"></i> Laundry</a>
+    <a href="fee.html" class="active"><i class="fa-solid fa-credit-card"></i>Payments</a>
+    <a href="customer.html"><i class="fa-solid fa-headset"></i> Customer Service</a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <div class="fee-container">
+      <h1><i class="fa-solid fa-wallet"></i> Payment Summary</h1>
+      <table class="payment-table">
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Paid Amount (₹)</th>
+            <th>Outstanding (₹)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Hostel Fee</td>
+            <td>25,000</td>
+            <td>5,000</td>
+          </tr>
+          <tr>
+            <td>Mess Fee</td>
+            <td>8,000</td>
+            <td>2,000</td>
+          </tr>
+          <tr>
+            <td>Laundry Charges</td>
+            <td>1,200</td>
+            <td>300</td>
+          </tr>
+          <tr>
+            <td>Housekeeping Fee</td>
+            <td>1,500</td>
+            <td>0</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th>Total</th>
+            <th>₹35,700</th>
+            <th>₹7,300</th>
+          </tr>
+        </tfoot>
+      </table>
+
+      <button id="payNow" class="btn pay"><i class="fa-solid fa-credit-card"></i> Pay Outstanding</button>
+
+      <!-- Payment Form -->
+      <form id="paymentForm" class="payment-form" style="display: none;">
+        <h2><i class="fa-solid fa-money-bill"></i> Complete Your Payment</h2>
+
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter your name" required>
+
+        <label for="studentId">Student ID</label>
+        <input type="text" id="studentId" placeholder="Enter your student ID" required>
+
+        <label for="amount">Amount to Pay (₹)</label>
+        <input type="number" id="amount" placeholder="7300" required>
+
+        <label for="paymentMethod">Payment Method</label>
+        <select id="paymentMethod" required>
+          <option value="">Select Payment Method</option>
+          <option value="card">Credit/Debit Card</option>
+          <option value="upi">UPI</option>
+          <option value="netbanking">Net Banking</option>
+        </select>
+
+        <div id="cardDetails" class="extra-details" style="display: none;">
+          <label for="cardNumber">Card Number</label>
+          <input type="text" id="cardNumber" maxlength="16" placeholder="Enter your card number">
+
+          <label for="expiry">Expiry Date</label>
+          <input type="month" id="expiry">
+
+          <label for="cvv">CVV</label>
+          <input type="password" id="cvv" maxlength="3" placeholder="•••">
+        </div>
+
+        <div id="upiDetails" class="extra-details" style="display: none;">
+          <label for="upiId">UPI ID</label>
+          <input type="text" id="upiId" placeholder="example@upi">
+        </div>
+
+        <div id="netbankingDetails" class="extra-details" style="display: none;">
+          <label for="bank">Select Bank</label>
+          <select id="bank">
+            <option>SBI</option>
+            <option>ICICI Bank</option>
+            <option>HDFC Bank</option>
+            <option>Axis Bank</option>
+            <option>Punjab National Bank</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn submit"><i class="fa-solid fa-check"></i> Pay Now</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="fee.js"></script>
+</body>
+</html>
